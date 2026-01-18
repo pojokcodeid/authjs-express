@@ -1,0 +1,33 @@
+### REGISTER
+
+POST http://localhost:3000/api/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "name": "Alice",
+  "password": "secret"
+}
+
+
+### LOGIN
+
+POST http://localhost:3000/api/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "secret"
+}
+
+
+### PROTECTED
+
+# @attach-cookie-jar
+
+GET http://localhost:3000/api/protected HTTP/1.1
+
+
+### LOGOUT
+
+POST http://localhost:3000/api/logout HTTP/1.1
